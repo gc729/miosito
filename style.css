@@ -1,0 +1,40 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,serif;background:#f0e5cf;color:#282828;line-height:1.7}
+header{background:#26382e;color:#f0e5cf;text-align:center;padding:45px 20px}
+header h1{font-size:40px;letter-spacing:3px;margin-bottom:10px}
+.immagine-iniziale{width:100%;max-height:400px;object-fit:cover;display:block}
+nav{background:#98734f;padding:15px;text-align:center;position:sticky;top:0;z-index:10}
+nav a{color:white;text-decoration:none;margin:0 20px;font-size:18px;font-weight:bold}
+nav a:hover{color:#f0e5cf;text-decoration:underline}
+main{max-width:1050px;margin:40px auto;padding:0 20px}
+section{background:#fffaf0;padding:35px;margin-bottom:40px;border-left:6px solid #98734f;border-radius:8px;box-shadow:0 3px 10px #00000014;scroll-margin-top:85px}
+section h2{color:#26382e;font-size:30px;margin-bottom:20px;border-bottom:2px solid #98734f;padding-bottom:10px}
+section h3{color:#765538;margin-top:22px;margin-bottom:10px}
+section p{margin-bottom:15px}
+section ul{padding-left:25px;margin-bottom:15px}
+.immagine-sezione{width:100%;max-height:350px;object-fit:cover;border-radius:8px;margin:15px 0 20px;display:block}
+.didascalia{text-align:center;color:#765538;font-size:14px;font-style:italic;margin-top:-12px;margin-bottom:20px}
+.approfondimento{background:#f0e5cf;border-left:4px solid #98734f;padding:18px;margin-top:20px;border-radius:5px}
+.approfondimento h3{margin-top:0}
+footer{background:#26382e;color:#f0e5cf;text-align:center;padding:25px;margin-top:40px}
+
+/* Laboratorio interattivo: contenitore, scacchiera e comandi */
+.laboratorio{margin-top:28px;padding:22px;background:#f0e5cf;border-radius:10px}
+.laboratorio-intro{margin-bottom:16px}
+.chess-layout{display:grid;grid-template-columns:minmax(260px,520px) 1fr;gap:22px;align-items:start}
+#chessboard{display:grid;grid-template-columns:repeat(8,1fr);width:100%;max-width:520px;aspect-ratio:1;border:5px solid #765538;border-radius:4px;overflow:hidden}
+.square{border:0;display:grid;place-items:center;position:relative;aspect-ratio:1;font-family:"Segoe UI Symbol","DejaVu Sans",serif;font-size:clamp(23px,5vw,48px);cursor:pointer;padding:0}
+.light{background:#f0d9b5}.dark{background:#b58863}
+.square.selected{outline:4px solid #e0b400;outline-offset:-4px}
+.square.target:after{content:"";width:24%;height:24%;border-radius:50%;background:#286b43aa;position:absolute}
+.square.capture:after{content:"";position:absolute;inset:5%;border:4px solid #286b43aa;border-radius:50%}
+.chess-controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chess-controls button,.exercise-button{background:#26382e;color:#fffaf0;border:0;border-radius:5px;padding:10px 13px;font:inherit;cursor:pointer}
+.chess-controls button:hover,.exercise-button:hover{background:#3d5948}
+.chess-controls button:disabled{opacity:.45;cursor:not-allowed}
+#game-status{font-weight:bold;color:#26382e;margin:8px 0}
+#move-list{background:#fffaf0;padding:12px;border-radius:6px;min-height:70px;max-height:180px;overflow:auto;font-size:14px}
+#exercise-feedback{font-weight:bold;margin-top:10px;min-height:28px}
+.small-note{font-size:13px;color:#655746;margin-top:10px}
+@media(max-width:700px){header h1{font-size:27px}nav a{display:inline-block;margin:5px 8px;font-size:15px}section{padding:22px}section h2{font-size:25px}.immagine-sezione{max-height:230px}.chess-layout{grid-template-columns:1fr}}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Il mondo degli scacchi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>♟ IL MONDO DEGLI SCACCHI ♟</h1>
+<p>Strategia, logica e intelligenza sulla scacchiera</p>
+</header>
+
+<img src="img/scacchi-intro.jpg" alt="Pezzi degli scacchi" class="immagine-iniziale">
+
+<nav>
+<a href="#apertura">Apertura</a>
+<a href="#mediogioco">Mediogioco</a>
+<a href="#finale">Finale</a>
+</nav>
+
+<main>
+<section id="apertura">
+<h2>1. L'apertura</h2>
+<img src="img/scacchiera-iniziale.jpg" alt="Posizione iniziale degli scacchi" class="immagine-sezione">
+<p class="didascalia">La posizione iniziale di una partita a scacchi.</p>
+<p>L'apertura è la fase iniziale di una partita. Gli obiettivi principali sono sviluppare i pezzi, controllare il centro e mettere al sicuro il re.</p>
+<h3>I principi fondamentali</h3>
+<ul><li>Controllare le case centrali.</li><li>Sviluppare cavalli e alfieri.</li><li>Arroccare per proteggere il re.</li><li>Evitare mosse inutili con lo stesso pezzo.</li></ul>
+<img src="img/cavallo.jpg" alt="Pezzo del cavallo sulla scacchiera" class="immagine-sezione">
+<h3>Le aperture più conosciute</h3>
+<ul><li>Apertura italiana.</li><li>Partita spagnola.</li><li>Difesa siciliana.</li><li>Gambetto di donna.</li></ul>
+<div class="approfondimento"><h3>Perché è importante l'apertura?</h3><p>Una buona apertura permette di ottenere una posizione equilibrata e preparare le strategie delle fasi successive.</p></div>
+</section>
+
+<section id="mediogioco">
+<h2>2. Il mediogioco</h2>
+<img src="img/diagramma.jpg" alt="Diagramma di una posizione scacchistica" class="immagine-sezione">
+<p class="didascalia">Un esempio di posizione da analizzare.</p>
+<p>Il mediogioco è la fase centrale della partita. I giocatori cercano di sfruttare la posizione dei propri pezzi per ottenere un vantaggio.</p>
+<h3>Le strategie principali</h3>
+<ul><li>Controllare le colonne aperte.</li><li>Coordinare i propri pezzi.</li><li>Creare punti deboli nell'avversario.</li><li>Organizzare attacchi contro il re.</li></ul>
+<img src="img/mossa.jpg" alt="Un giocatore che muove un pezzo" class="immagine-sezione">
+<h3>Le tattiche fondamentali</h3>
+<ul>
+<li><strong>Doppio attacco:</strong> attaccare due pezzi contemporaneamente.</li>
+<li><strong>Inchiodatura:</strong> limitare il movimento di un pezzo avversario.</li>
+<li><strong>Infilata:</strong> attaccare un pezzo importante dietro un altro.</li>
+<li><strong>Attacco di scoperta:</strong> liberare la linea di attacco di un altro pezzo.</li>
+<li><strong>Sacrificio:</strong> cedere materiale per ottenere un vantaggio.</li>
+</ul>
+<img src="img/scacco-matto.jpg" alt="Pezzi degli scacchi in una posizione conclusiva" class="immagine-sezione">
+<div class="approfondimento"><h3>La capacità di calcolo</h3><p>Nel mediogioco sono fondamentali il calcolo delle varianti, la pianificazione e la valutazione della posizione.</p></div>
+
+<!-- Laboratorio aggiunto: partita libera e piccolo esercizio guidato -->
+<div class="laboratorio">
+<h3>Laboratorio interattivo</h3>
+<p class="laboratorio-intro">Sposta i pezzi cliccando prima sul pezzo e poi sulla casa di destinazione. Puoi provare una partita libera oppure seguire la breve lezione guidata.</p>
+<div class="chess-layout">
+<div>
+<div id="chessboard" aria-label="Scacchiera interattiva"></div>
+<div class="chess-controls">
+<button id="undo-btn" type="button">Indietro</button>
+<button id="next-btn" type="button">Mossa guidata</button>
+<button id="reset-btn" type="button">Ricomincia</button>
+<button id="free-btn" type="button">Partita libera</button>
+</div>
+</div>
+<div>
+<p id="game-status" aria-live="polite">Caricamento della scacchiera…</p>
+<strong>Le mosse</strong>
+<div id="move-list">Nessuna mossa ancora.</div>
+<p class="small-note">La lezione guidata mostra i primi passi dell'apertura italiana. Se giochi una mossa diversa, puoi continuare liberamente.</p>
+<hr style="margin:14px 0;border:0;border-top:1px solid #c9b99f">
+<strong>Esercizio: trova la mossa migliore</strong>
+<p>Nel diagramma seguente il Bianco può dare scacco matto in una mossa. Premi “Mostra esercizio” per caricare la posizione, poi prova a risolverla sulla scacchiera.</p>
+<div class="chess-controls"><button id="puzzle-btn" class="exercise-button" type="button">Mostra esercizio</button></div>
+<p id="exercise-feedback" aria-live="polite"></p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="finale">
+<h2>3. Il finale</h2>
+<img src="img/finale.jpg" alt="Pezzi degli scacchi durante un finale" class="immagine-sezione">
+<p class="didascalia">Nel finale il re diventa un pezzo attivo.</p>
+<p>Il finale è l'ultima fase della partita. Generalmente rimangono pochi pezzi sulla scacchiera e il re assume un ruolo molto più attivo.</p>
+<h3>I principi fondamentali</h3>
+<ul><li>Attivare il re.</li><li>Favorire l'avanzamento dei pedoni.</li><li>Creare pedoni passati.</li><li>Controllare le case di promozione.</li></ul>
+<img src="img/strategia.jpg" alt="Re nero e pedone bianco sulla scacchiera" class="immagine-sezione">
+<h3>Le principali tipologie di finale</h3>
+<ul><li>Re e pedone contro re.</li><li>Finali di torre.</li><li>Finali di alfiere.</li><li>Finali di cavallo.</li><li>Finali di donna.</li></ul>
+<img src="img/orologio.jpg" alt="Orologio da competizione per gli scacchi" class="immagine-sezione">
+<div class="approfondimento"><h3>L'importanza del finale</h3><p>La conoscenza dei finali permette di trasformare un vantaggio in vittoria oppure di difendere correttamente una posizione difficile.</p></div>
+</section>
+</main>
+
+<footer><p>Il mondo degli scacchi - Progetto scolastico</p><p>Strategia, concentrazione e logica</p></footer>
+
+<!-- Libreria chess.js: gestisce le regole complete degli scacchi. Richiede Internet per essere caricata. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
